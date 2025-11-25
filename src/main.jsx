@@ -1,6 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import './index.css'
 import Login from "./Pages/Login.jsx";
 import Register from "./Pages/Register.jsx";
 import Home from "./Pages/Home.jsx";
