@@ -34,6 +34,7 @@ export default function Register() {
       });
 
       const navigate = useNavigate()
+      
       const data = await response.json();
 
       if (!response.ok) {
